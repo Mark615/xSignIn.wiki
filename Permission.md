@@ -1,9 +1,11 @@
-xlogin.login - For /xlogin <login | register>
+xlogin.login - for command access [xlogin]
 
-xlogin.login.change - For /xlogin change
+xlogin.login - for register player and login player
 
-xlogin.login.reset - For /xlogin reset
+xlogin.login.change - for changing player password
 
-xlogin.login.set - For /xlogin set
+xlogin.login.reset - for reseting player account
 
-xlogin.autorelog - For automatic relogging
+xlogin.login.set - for setting target player password
+
+xlogin.autorelog - for automatic relogging, after disconnect
