@@ -1,4 +1,4 @@
-# xLogin
+# xSignIn
 Light weight Login plugin
 
 # Soon ...
