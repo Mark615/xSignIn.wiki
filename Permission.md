@@ -9,3 +9,7 @@ xsignin.login.reset - for reseting player account
 xsignin.login.set - for setting target player password
 
 xsignin.autorelog - for automatic relogging, after disconnect
+
+xsignin.maintenance.join - for joining on maintenance mode
+
+xsignin.maintenance.admin - for maintenance command
