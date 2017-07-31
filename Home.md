@@ -1,7 +1,9 @@
 # xSignIn
-Light weight Login plugin
+Light weight Login plugin with diffrent helpfull functions.
 
-# Soon ...
-* password policys
-* agb, impressum
+- hashed passwords
+- password policys
+- agb
 
+# Soon
+activity history
